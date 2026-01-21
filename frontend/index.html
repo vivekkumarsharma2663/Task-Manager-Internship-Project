@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Task Manager – Vivek Kumar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Task Manager – Vivek Kumar</h1>
+</header>
+
+<div class="container">
+
+  <h3>Add / Edit Task</h3>
+  <input type="text" id="title" placeholder="Task Title">
+  <input type="text" id="desc" placeholder="Description">
+
+  <button onclick="addTask()" id="addBtn">Add Task</button>
+  <button onclick="updateTask()" id="updateBtn" style="display:none;">Update Task</button>
+
+  <h3>All Tasks (<span id="taskCount">0</span>)</h3>
+  <div id="taskList"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
